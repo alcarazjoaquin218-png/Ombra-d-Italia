@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101018"><meta name="description" content="Ombra d'Italia — una aventura cinematográfica de plataformas 2D.">
+<title>OMBRA D'ITALIA — La última promesa</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="shell">
+  <header class="topbar"><div class="brand"><span class="sigil">✦</span><span>STUDIO <b>NOTTE</b></span></div><div class="topnote">ITALIA · 1944 · UNA HISTORIA DE RESISTENCIA</div><button id="soundBtn" class="sound" aria-label="Activar o silenciar sonido">♫ SONIDO: ON</button></header>
+  <main>
+    <section id="titleScreen" class="screen active">
+      <div class="title-art"><div class="moon"></div><div class="title-copy"><p class="eyebrow">UNA AVENTURA DE SUPERVIVENCIA</p><h1>OMBRA<br><i>D'ITALIA</i></h1><p class="subtitle">LA ÚLTIMA PROMESA</p><div class="rule"></div><p class="intro">Italia, invierno de 1944. La guerra se llevó casi todo.<br>Esta noche, Marco irá a recuperar lo único que le queda.</p><button id="startBtn" class="primary">COMENZAR LA AVENTURA <span>▶</span></button><button id="continueBtn" class="secondary">CONTINUAR PARTIDA</button><p class="tiny">UNA HISTORIA FICTICIA · INSPIRADA EN LA ITALIA DE 1944</p></div><div class="title-village"></div></div>
+    </section>
+    <section id="gameScreen" class="screen">
+      <div class="gamebar"><div><span class="chapter" id="chapter">CAPÍTULO I</span><b id="levelName">LA ALDEA EN SOMBRAS</b></div><div class="stats"><span>♥ <b id="hearts">3</b></span><span>✦ <b id="relics">0</b></span><span>◆ <b id="stones">8</b></span></div><button id="pauseBtn" class="pause">Ⅱ</button></div>
+      <div class="canvas-wrap"><canvas id="game" width="960" height="540" aria-label="Juego Ombra d'Italia"></canvas><div id="toast"></div><div id="dialogue" class="dialogue hidden"><span id="speaker">MARCO</span><p id="dialogueText"></p><button id="dialogueNext">CONTINUAR ▸</button></div><div id="overlay" class="overlay hidden"><div class="panel"><p class="eyebrow" id="overlayEyebrow">PAUSA</p><h2 id="overlayTitle">LA NOCHE ESPERA</h2><p id="overlayText">Respira. Reagrúpate.</p><button id="resumeBtn" class="primary">VOLVER AL JUEGO</button><button id="restartBtn" class="secondary">REINICIAR DESDE EL ÚLTIMO REFUGIO</button><button id="menuBtn" class="secondary">VOLVER AL MENÚ</button></div></div></div>
+      <div class="controls"><span><kbd>A</kbd><kbd>D</kbd> / <kbd>←</kbd><kbd>→</kbd> MOVER</span><span><kbd>ESPACIO</kbd> SALTAR</span><span><kbd>J</kbd> LANZAR</span><span><kbd>K</kbd> GOLPEAR</span><span><kbd>ESC</kbd> PAUSA</span></div>
+      <div class="touch"><button data-key="left">◀</button><button data-key="right">▶</button><button data-key="jump">⤒</button><button data-key="throw">●</button><button data-key="attack">✦</button></div>
+    </section>
+    <section id="endScreen" class="screen"><div class="endcard"><p class="eyebrow">EL FINAL DE UN VIAJE</p><h2 id="endTitle">LA PROMESA</h2><p id="endText"></p><div class="endstats" id="endStats"></div><button id="againBtn" class="primary">VOLVER A JUGAR</button><button id="endMenuBtn" class="secondary">MENÚ PRINCIPAL</button></div></section>
+  </main>
+  <footer><span>OMBRA D'ITALIA</span><span>HECHO PARA JUGAR · NO PARA RENDIRSE</span><span>© STUDIO NOTTE</span></footer>
+</div><script src="game.js"></script>
+</body></html>
