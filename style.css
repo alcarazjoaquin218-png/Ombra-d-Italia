@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:wght@400;600;700&display=swap');
+:root{color-scheme:dark;--cream:#eadfc4;--gold:#d4a65d;--red:#a84b37}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:22px;background:radial-gradient(ellipse at 50% 15%,#39404a 0,#202630 48%,#10151c 100%);color:var(--cream);font-family:'Roboto Mono',monospace;display:flex;justify-content:center;align-items:center}
+.wrap{width:min(1120px,100%)}
+.masthead{display:flex;align-items:center;justify-content:space-between;margin:0 4px 13px;color:#c9b991;font-size:10px;letter-spacing:2px}
+.logo{font:12px 'Press Start 2P',monospace;color:#f0e5cd}.star{color:var(--gold);font-size:20px;vertical-align:-2px;margin-right:8px}
+.chapter span{color:var(--red);padding:0 8px}
+.cabinet{padding:8px;background:linear-gradient(135deg,#71614d,#28282b 25%,#15191e 70%,#76634c);border:1px solid #99805c;box-shadow:0 24px 70px #000b,0 0 0 3px #11151a}
+.screen{position:relative;overflow:hidden;background:#151b20;border:3px solid #11151a}
+canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated;image-rendering:crisp-edges;touch-action:none}
+.screen-panel{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:18px;background:linear-gradient(90deg,#0b1115ed,#11171be0 50%,#0b1115ed)}
+.is-hidden{display:none!important}
+.intro-box,.message-box{width:min(600px,100%);padding:30px 36px;text-align:center;background:linear-gradient(145deg,#2c2a2aF5,#171d22F7);border:1px solid #9a794e;box-shadow:0 0 0 5px #17191c,0 0 0 6px #66543d}
+.overline{font:9px 'Press Start 2P',monospace;letter-spacing:1px;color:var(--gold);margin-bottom:20px}
+.title{font:clamp(25px,5vw,43px)/1.55 'Press Start 2P',monospace;color:#f4e6c8;text-shadow:4px 4px #713d32}
+.title span{color:#d9a95f}
+.rule{color:#c79b58;margin:14px 0 18px;font-size:12px}
+.intro-box p,.message-box p{max-width:480px;margin:0 auto 12px;color:#d4cbb8;font-size:12px;line-height:1.9}
+.intro-box p.emphasis{color:#e4b96e;margin-bottom:22px}
+.main-button{border:2px solid #f0c77e;background:#a74b36;color:#fff0d3;padding:16px 22px;cursor:pointer;font:10px 'Press Start 2P',monospace;box-shadow:4px 4px 0 #572d29}
+.main-button:hover{filter:brightness(1.2);transform:translate(-1px,-1px)}
+.main-button b{color:#ffe0a1;margin-left:12px}
+.hint{font-size:8px;color:#8f897c;letter-spacing:1px;margin-top:22px;line-height:1.8}
+.message-title{font:16px/1.7 'Press Start 2P',monospace;color:#f0e2c4;margin:0 0 20px}
+.below{padding:14px 3px 4px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.key-help{display:flex;gap:17px;flex-wrap:wrap}
+.key-help span{display:flex;align-items:center;gap:4px;color:#d4c6a8;font-size:9px}
+kbd{padding:4px 6px;border:1px solid #76664f;border-bottom-width:3px;border-radius:3px;background:#37383a;color:#fff0d1;font:9px 'Roboto Mono',monospace}
+.key-help small{margin-left:5px;color:#a89c83;letter-spacing:1px}
+.objective{font-size:9px;letter-spacing:1px;color:#d4a65d}
+.objective span{color:#806f56}
+footer{text-align:center;margin-top:13px;font-size:8px;letter-spacing:2px;color:#716e67}
+.mobile-help{display:none;width:100%;justify-content:space-between}
+.touch-cluster{display:flex;gap:9px}
+.touch{width:55px;height:48px;border:1px solid #8b7654;background:#292d31;color:#f1dfbd;font:16px 'Press Start 2P',monospace;touch-action:none;user-select:none}
+.touch.action{background:#713e32}
+@media(max-width:700px){body{padding:8px;align-items:flex-start}.masthead{font-size:8px}.logo{font-size:9px}.chapter{font-size:8px}.cabinet{padding:4px}.intro-box{padding:18px 13px}.intro-box p,.message-box p{font-size:10px}.main-button{font-size:8px;padding:13px}.hint{font-size:7px}.key-help{display:none}.mobile-help{display:flex}.objective{width:100%;text-align:center;font-size:8px}footer{font-size:7px;line-height:1.8}}

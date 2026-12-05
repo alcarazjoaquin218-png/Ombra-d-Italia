@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#111820">
+  <title>Ombra d'Italia — La última promesa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="masthead">
+      <div class="logo"><span class="star">✦</span> OMBRA D'ITALIA</div>
+      <div class="chapter">CAPÍTULO I <span>·</span> ITALIA, 1944</div>
+    </header>
+
+    <section class="cabinet">
+      <div class="screen">
+        <canvas id="game" width="960" height="540" aria-label="Ombra d'Italia, juego de plataformas"></canvas>
+
+        <div id="intro" class="screen-panel">
+          <div class="intro-box">
+            <div class="overline">ITALIA · INVIERNO DE 1944</div>
+            <div class="title">LA ÚLTIMA<br><span>PROMESA</span></div>
+            <div class="rule">✦ ━━━━━━━━━━━━━━━━━ ✦</div>
+            <p>La milicia se llevó a Lucia durante la noche. Su padre, Marco Bellini, sigue sus huellas entre pueblos ocupados, caminos rotos y puestos de vigilancia.</p>
+            <p class="emphasis">No es un soldado. Es un padre que no piensa rendirse.</p>
+            <button id="start" class="main-button">EMPEZAR <b>▶</b></button>
+            <div class="hint">A / D O FLECHAS · ESPACIO PARA SALTAR · J PARA LANZAR</div>
+          </div>
+        </div>
+
+        <div id="pause" class="screen-panel is-hidden">
+          <div class="message-box">
+            <div class="overline">PAUSA</div>
+            <div class="message-title">La búsqueda continúa.</div>
+            <button id="resume" class="main-button">SEGUIR JUGANDO <b>▶</b></button>
+          </div>
+        </div>
+
+        <div id="ending" class="screen-panel is-hidden">
+          <div class="message-box">
+            <div class="overline" id="ending-kicker">FIN</div>
+            <div class="message-title" id="ending-title">La promesa</div>
+            <p id="ending-copy"></p>
+            <button id="restart" class="main-button">VOLVER A JUGAR <b>↻</b></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="below">
+      <div class="key-help">
+        <span><kbd>A</kbd><kbd>D</kbd> / <kbd>←</kbd><kbd>→</kbd> <small>MOVER</small></span>
+        <span><kbd>ESPACIO</kbd> / <kbd>W</kbd> <small>SALTAR</small></span>
+        <span><kbd>J</kbd> <small>LANZAR</small></span>
+        <span><kbd>P</kbd> <small>PAUSA</small></span>
+      </div>
+      <div class="mobile-help">
+        <div class="touch-cluster">
+          <button class="touch" data-hold="left" aria-label="Mover a la izquierda">◀</button>
+          <button class="touch" data-hold="right" aria-label="Mover a la derecha">▶</button>
+        </div>
+        <div class="touch-cluster">
+          <button class="touch action" data-hold="throw" aria-label="Lanzar piedra">J</button>
+          <button class="touch action" data-hold="jump" aria-label="Saltar">↑</button>
+        </div>
+      </div>
+      <div class="objective">OBJETIVO <span>—</span> ATRAVESÁ EL PUEBLO, SUPERÁ A LOS GUARDIAS Y ENCONTRÁ A LUCIA.</div>
+    </section>
+    <footer>UNA AVENTURA DE PLATAFORMAS · PIXEL ART · HECHO PARA JUGAR EN EL NAVEGADOR</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
